@@ -22,7 +22,7 @@ export const PROJECTS = [
     status: "completed",
     stack: ["React", "TypeScript", "Tailwind CSS", "Prisma", "Vite"],
     github: "https://github.com/Mohking999/CRM",
-    live: "https://mohking999.github.io/CRM/",
+    live: "https://crm-plum-seven-22.vercel.app/",
     screenshots: [
       {
         src: new URL("../../asstes/projects/crm.png", import.meta.url).href,
