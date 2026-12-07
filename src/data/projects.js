@@ -5,10 +5,30 @@ export const PROJECTS = [
   {
     id: "mystyle",
     category: ["saas", "web"],
-    status: "in_development",
-    stack: ["React", "FastAPI", "Three.js", "PostgreSQL"],
-    github: null,
-    live: null,
+    status: "completed",
+    stack: ["React", "TypeScript", "Tailwind CSS", "Express", "Prisma"],
+    github: "https://github.com/Mohking999/my-style-sample",
+    live: "https://mystyledz.online/",
+    screenshots: [
+      {
+        src: new URL("../../asstes/projects/mystyle.png", import.meta.url).href,
+        title: "storefront",
+      },
+    ],
+  },
+  {
+    id: "crm",
+    category: ["saas", "web"],
+    status: "completed",
+    stack: ["React", "TypeScript", "Tailwind CSS", "Prisma", "Vite"],
+    github: "https://github.com/Mohking999/CRM",
+    live: "https://mohking999.github.io/CRM/",
+    screenshots: [
+      {
+        src: new URL("../../asstes/projects/crm.png", import.meta.url).href,
+        title: "workspace",
+      },
+    ],
   },
   {
     id: "mohamed_service",
@@ -17,6 +37,12 @@ export const PROJECTS = [
     stack: ["PHP", "MySQL"],
     github: null,
     live: "https://mohking999.github.io/welcome/",
+    screenshots: [
+      {
+        src: new URL("../../asstes/projects/mohamed_service.png", import.meta.url).href,
+        title: "landing",
+      },
+    ],
   },
   {
     id: "resto",
@@ -25,6 +51,12 @@ export const PROJECTS = [
     stack: ["PHP", "HTML", "CSS", "JavaScript"],
     github: null,
     live: "https://restoalsalamelbayadh.online/",
+    screenshots: [
+      {
+        src: new URL("../../asstes/projects/resto.png", import.meta.url).href,
+        title: "home",
+      },
+    ],
   },
   {
     id: "adhahi",
@@ -33,6 +65,12 @@ export const PROJECTS = [
     stack: ["React", "TypeScript", "Kotlin"],
     github: "https://github.com/Mohking999/frontend-suggest",
     live: "https://mohking999.github.io/frontend/",
+    screenshots: [
+      {
+        src: new URL("../../asstes/projects/adhahi.png", import.meta.url).href,
+        title: "preview",
+      },
+    ],
   },
   {
     id: "gestionsalles",
@@ -41,6 +79,16 @@ export const PROJECTS = [
     stack: ["PHP 8.2+", "MySQL", "PDO"],
     github: "https://github.com/Mohking999/reservesite",
     live: "https://reservesite.liveblog365.com/login.php",
+    screenshots: [
+      {
+        src: new URL("../../asstes/projects/gestionsalles.png", import.meta.url).href,
+        title: "dashboard",
+      },
+      {
+        src: new URL("../../asstes/projects/gestionsalles_login.png", import.meta.url).href,
+        title: "login",
+      },
+    ],
   },
   {
     id: "salle_de_fetes",
@@ -93,6 +141,12 @@ export const PROJECTS = [
         url: "https://zira3i-ai-cyber-agronomic-plant-doc.vercel.app/",
       },
     ],
+    screenshots: [
+      {
+        src: new URL("../../asstes/projects/zira3i.png", import.meta.url).href,
+        title: "dashboard",
+      },
+    ],
   },
   {
     id: "PHONE_STORE",
@@ -101,6 +155,12 @@ export const PROJECTS = [
     stack: ["React", "Node.js", "PostgreSQL"],
     github: "https://github.com/Mohking999/phone-store.git",
     live: "https://pixel-perfect-cyan-five.vercel.app/",
+    screenshots: [
+      {
+        src: new URL("../../asstes/projects/phone_store.png", import.meta.url).href,
+        title: "storefront",
+      },
+    ],
   },
 ];
 

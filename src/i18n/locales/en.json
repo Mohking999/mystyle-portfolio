@@ -80,34 +80,59 @@
     "gallery_open_full": "Open full-size screenshot: {{title}}",
     "close": "Close",
     "mystyle": {
-      "title": "MyStyle",
-      "problem": "Buying made-to-measure clothing online usually means guessing how it will fit.",
-      "description": "An AI-assisted fashion platform with 2D-to-3D garment generation, a FastAPI backend, and a React frontend. Built on a zero-inventory, made-to-measure production model for the Algerian market.",
-      "role": "Founder of MyStyle, an ANPT-affiliated fashion-tech startup — product direction and 3D/technical leadership."
+      "title": "MyStyle (mystyledz.online)",
+      "problem": "Buying made-to-measure and traditional Algerian clothing online usually means guessing how it will fit.",
+      "description": "A live Algerian fashion e-commerce and made-to-measure platform supporting 69 wilayas, trilingual LTR/RTL localization, custom tailoring workflows, and cash-on-delivery tracking.",
+      "role": "Founder & Full-Stack Developer of MyStyle (mystyledz.online) — product architecture, UI/UX, and backend engineering.",
+      "screenshots": {
+        "storefront": "MyStyle live storefront on mystyledz.online"
+      }
+    },
+    "crm": {
+      "title": "CRM Workspace",
+      "problem": "Sales teams needed a fast, unified workspace to manage leads, deals, tasks, call logs, and AI-assisted follow-ups.",
+      "description": "A modular CRM web application built with React, TypeScript, Tailwind CSS, and Prisma, featuring pipeline views, contact & organization management, call logging, and an integrated AI assistant.",
+      "role": "Designed and built the CRM frontend, data models, and AI chat integration.",
+      "screenshots": {
+        "workspace": "CRM home workspace and pipeline overview"
+      }
     },
     "mohamed_service": {
       "title": "Mohamed Service",
       "problem": "Finding trustworthy electronics and repair advice locally is fragmented.",
       "description": "A sample landing page for an electronics service concept, presenting product sourcing, technical advice, and support for phones and computers in an Arabic-first interface.",
-      "role": "Designed and built the sample page."
+      "role": "Designed and built the sample page.",
+      "screenshots": {
+        "landing": "Mohamed Service Arabic-first landing page"
+      }
     },
     "resto": {
       "title": "Resto Al Salam El Bayadh",
       "problem": "A local restaurant needed an online presence for its menu and reservations.",
       "description": "A responsive PHP-powered restaurant website covering menus, reservations, and local cuisine, with a clean, fast layout.",
-      "role": "Designed and built the PHP restaurant site."
+      "role": "Designed and built the PHP restaurant site.",
+      "screenshots": {
+        "home": "Resto Al Salam El Bayadh home page and menu"
+      }
     },
     "adhahi": {
       "title": "Adhahi App Preview",
       "problem": "Stakeholders needed to validate an Android app's UI before committing to native development.",
       "description": "An enterprise-ready presentation app in React and TypeScript, showcasing a Kotlin-built Android interface through interactive UI flows.",
-      "role": "Built the interactive React/TypeScript preview."
+      "role": "Built the interactive React/TypeScript preview.",
+      "screenshots": {
+        "preview": "Adhahi interactive Android UI preview"
+      }
     },
     "gestionsalles": {
       "title": "GestionSalles",
       "problem": "Manual hall booking led to double-bookings and no bilingual support.",
       "description": "A bilingual (French/Arabic) room reservation system with secure authentication, an admin dashboard, real-time availability, and double-booking prevention.",
-      "role": "Built the full PHP/MySQL system."
+      "role": "Built the full PHP/MySQL system.",
+      "screenshots": {
+        "dashboard": "GestionSalles admin dashboard",
+        "login": "GestionSalles authentication screen"
+      }
     },
     "salle_de_fetes": {
       "title": "Salle de Fêtes",
@@ -127,13 +152,19 @@
       "title": "Zira3i v1",
       "problem": "Farm management needed a simpler way to track operations and daily planning.",
       "description": "A practical agricultural platform designed to improve visibility over farm work, planning, and operational coordination.",
-      "role": "Designed and built the platform with a workflow-first approach."
+      "role": "Designed and built the platform with a workflow-first approach.",
+      "screenshots": {
+        "dashboard": "Zira3i agronomic monitoring dashboard"
+      }
     },
     "PHONE_STORE": {
       "title": "Phone Store",
       "problem": "Shopping for a phone online should make comparing devices and choosing the right one straightforward.",
       "description": "A full-stack phone storefront built with React, Node.js, and PostgreSQL, bringing product browsing and purchasing into one place.",
-      "role": "Full-stack development across the React storefront, Node.js services, and PostgreSQL data layer."
+      "role": "Full-stack development across the React storefront, Node.js services, and PostgreSQL data layer.",
+      "screenshots": {
+        "storefront": "Phone Store product catalog and search"
+      }
     }
   },
   "scene": {

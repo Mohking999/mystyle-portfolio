@@ -80,34 +80,59 @@
     "gallery_open_full": "Ouvrir la capture en taille réelle : {{title}}",
     "close": "Fermer",
     "mystyle": {
-      "title": "MyStyle",
-      "problem": "Acheter des vêtements sur-mesure en ligne revient souvent à deviner la coupe.",
-      "description": "Une plateforme de mode assistée par IA avec génération de vêtements 2D vers 3D, un backend FastAPI et un frontend React. Basée sur un modèle de production sur-mesure sans stock, pour le marché algérien.",
-      "role": "Fondateur de MyStyle, une startup de mode technologique affiliée à l'ANPT — direction produit et expertise technique/3D."
+      "title": "MyStyle (mystyledz.online)",
+      "problem": "Acheter des vêtements sur-mesure et traditionnels algériens en ligne revient souvent à deviner la coupe.",
+      "description": "Une plateforme e-commerce de mode algérienne et de confection sur-mesure en ligne couvrant 69 wilayas, avec support trilingue LTR/RTL et suivi de livraison.",
+      "role": "Fondateur et développeur full-stack de MyStyle (mystyledz.online) — architecture produit, UI/UX et backend.",
+      "screenshots": {
+        "storefront": "Vitrine en ligne MyStyle sur mystyledz.online"
+      }
+    },
+    "crm": {
+      "title": "CRM Workspace",
+      "problem": "Les équipes commerciales avaient besoin d'un espace unifié et rapide pour gérer prospects, affaires, tâches, appels et suivis par IA.",
+      "description": "Une application CRM modulaire conçue avec React, TypeScript, Tailwind CSS et Prisma, incluant vues pipeline, gestion des contacts et organisations, journal d'appels et assistant IA intégré.",
+      "role": "Conception et développement du frontend CRM, des modèles de données et de l'intégration IA.",
+      "screenshots": {
+        "workspace": "Espace de travail CRM et vue d'ensemble du pipeline"
+      }
     },
     "mohamed_service": {
       "title": "Mohamed Service",
       "problem": "Trouver des conseils fiables en électronique et en réparation localement est fragmenté.",
       "description": "Une page de démonstration pour un concept de service électronique, présentant l'approvisionnement de produits, les conseils techniques et l'assistance pour téléphones et ordinateurs, avec une interface pensée pour l'arabe.",
-      "role": "Conception et développement de la page de démonstration."
+      "role": "Conception et développement de la page de démonstration.",
+      "screenshots": {
+        "landing": "Page d'accueil Mohamed Service en arabe"
+      }
     },
     "resto": {
       "title": "Resto Al Salam El Bayadh",
       "problem": "Un restaurant local avait besoin d'une présence en ligne pour son menu et ses réservations.",
       "description": "Un site de restaurant responsive développé en PHP, présentant menus, réservations et cuisine locale avec une mise en page claire et rapide.",
-      "role": "Conception et développement du site PHP du restaurant."
+      "role": "Conception et développement du site PHP du restaurant.",
+      "screenshots": {
+        "home": "Page d'accueil et menu de Resto Al Salam El Bayadh"
+      }
     },
     "adhahi": {
       "title": "Adhahi App Preview",
       "problem": "Les parties prenantes devaient valider l'interface d'une application Android avant le développement natif.",
       "description": "Une application de présentation en React et TypeScript, illustrant une interface Android conçue en Kotlin à travers des parcours interactifs.",
-      "role": "Développement de l'aperçu interactif React/TypeScript."
+      "role": "Développement de l'aperçu interactif React/TypeScript.",
+      "screenshots": {
+        "preview": "Aperçu interactif de l'interface Android Adhahi"
+      }
     },
     "gestionsalles": {
       "title": "GestionSalles",
       "problem": "La réservation manuelle des salles entraînait des doubles réservations et aucun support bilingue.",
       "description": "Un système de réservation de salles bilingue (français/arabe) avec authentification sécurisée, tableau de bord admin, disponibilité en temps réel et prévention des doubles réservations.",
-      "role": "Développement complet du système PHP/MySQL."
+      "role": "Développement complet du système PHP/MySQL.",
+      "screenshots": {
+        "dashboard": "Tableau de bord administrateur GestionSalles",
+        "login": "Écran de connexion GestionSalles"
+      }
     },
     "salle_de_fetes": {
       "title": "Salle de Fêtes",
@@ -127,13 +152,19 @@
       "title": "Zira3i v1",
       "problem": "La gestion agricole avait besoin d'un moyen plus simple pour suivre les opérations et la planification quotidienne.",
       "description": "Une plateforme agricole pratique conçue pour améliorer la visibilité des tâches, de la planification et de l'organisation.",
-      "role": "Conception et développement de la plateforme avec un angle workflow."
+      "role": "Conception et développement de la plateforme avec un angle workflow.",
+      "screenshots": {
+        "dashboard": "Tableau de bord agronomique Zira3i"
+      }
     },
     "PHONE_STORE": {
       "title": "Phone Store",
       "problem": "Acheter un téléphone en ligne devrait permettre de comparer facilement les modèles et de faire le bon choix.",
       "description": "Une boutique de téléphones full-stack réalisée avec React, Node.js et PostgreSQL, réunissant la découverte des produits et l'achat.",
-      "role": "Développement full-stack du catalogue React, des services Node.js et de la couche de données PostgreSQL."
+      "role": "Développement full-stack du catalogue React, des services Node.js et de la couche de données PostgreSQL.",
+      "screenshots": {
+        "storefront": "Catalogue et recherche Phone Store"
+      }
     }
   },
   "scene": {
