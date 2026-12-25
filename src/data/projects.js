@@ -17,6 +17,24 @@ export const PROJECTS = [
     ],
   },
   {
+    id: "dearbook",
+    category: ["web"],
+    status: "completed",
+    stack: ["JavaScript", "HTML", "CSS", "Cloudflare Workers", "Cloudflare D1"],
+    github: null,
+    live: "https://dearbook.store/",
+    screenshots: [
+      {
+        src: new URL("../../asstes/projects/dearbook_home.jpg", import.meta.url).href,
+        title: "home",
+      },
+      {
+        src: new URL("../../asstes/projects/dearbook_shop.jpg", import.meta.url).href,
+        title: "shop",
+      },
+    ],
+  },
+  {
     id: "crm",
     category: ["saas", "web"],
     status: "completed",

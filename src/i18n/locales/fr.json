@@ -8,7 +8,11 @@
     "menu": "Menu",
     "close": "Fermer"
   },
-  "theme": { "light": "Clair", "dark": "Sombre", "toggle": "Changer de thème" },
+  "theme": {
+    "light": "Clair",
+    "dark": "Sombre",
+    "toggle": "Changer de thème"
+  },
   "hero": {
     "eyebrow": "Développeur Web & Mobile",
     "title_pre": "Je construis des ",
@@ -61,8 +65,19 @@
   "projects": {
     "eyebrow": "Projets",
     "heading": "Projets phares",
-    "filters": { "all": "Tous", "web": "Web", "desktop": "Bureau", "mobile": "Mobile", "saas": "SaaS", "java": "Java" },
-    "status": { "completed": "Terminé", "in_development": "En développement", "concept": "Concept" },
+    "filters": {
+      "all": "Tous",
+      "web": "Web",
+      "desktop": "Bureau",
+      "mobile": "Mobile",
+      "saas": "SaaS",
+      "java": "Java"
+    },
+    "status": {
+      "completed": "Terminé",
+      "in_development": "En développement",
+      "concept": "Concept"
+    },
     "role_label": "Mon rôle",
     "stack_label": "Technologies",
     "live_link": "Voir le site",
@@ -86,6 +101,16 @@
       "role": "Fondateur et développeur full-stack de MyStyle (mystyledz.online) — architecture produit, UI/UX et backend.",
       "screenshots": {
         "storefront": "Vitrine en ligne MyStyle sur mystyledz.online"
+      }
+    },
+    "dearbook": {
+      "title": "Dear Book (dearbook.store)",
+      "problem": "Une librairie présente sur Instagram avait besoin de sa propre boutique pour parcourir, rechercher et commander des livres.",
+      "description": "Une librairie en ligne en arabe (RTL) et en anglais, avec recherche, catégories, filtre par langue, favoris, panier, comptes clients, suivi des commandes, demandes de livres et livraison dans toutes les wilayas d'Algérie.",
+      "role": "Conception et développement de la boutique en ligne, et mise en service sur son propre domaine.",
+      "screenshots": {
+        "home": "Page d'accueil de Dear Book avec navigation par catégories en forme de fleur",
+        "shop": "Catalogue Dear Book avec recherche et filtres"
       }
     },
     "crm": {

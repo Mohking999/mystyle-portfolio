@@ -131,13 +131,13 @@ GitHub Actions builds the Vite app and publishes `dist/` through `.github/workfl
 
 1. Keep the repository Pages source set to **GitHub Actions**.
 2. Push changes to `main`, or run **Deploy to GitHub Pages** from the Actions tab.
-3. Keep `base` in `vite.config.js` set to `"/mystyle-portfolio/"` for this repository URL.
+3. `base` in `vite.config.js` is relative (`"./"`), so the site works at any repository name or custom domain.
 
 ## Before you ship
 
 - [x] Contact form opens a prefilled email with a mailto fallback
 - [ ] Swap the `<MD />` hero monogram / add a real screenshot if you'd like one
-- [ ] Double-check `base` in `vite.config.js` against your actual repo name
+- [x] `base` is relative, so no change is needed when the repository is renamed
 - [ ] Run `npm run build` once more and skim the console for warnings
 - [ ] Test with a screen reader and keyboard-only navigation (Tab, Escape on modals)
 - [ ] Test the language switcher in all three languages, including RTL in Arabic

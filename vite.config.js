@@ -1,11 +1,11 @@
 import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
 
-// IMPORTANT: change "base" to match the GitHub Pages URL for the repository.
-// This project is served from the repository path on GitHub Pages.
+// Relative base: the build works at any URL, so renaming the repository or
+// adding a custom domain needs no change here.
 export default defineConfig({
   plugins: [react()],
-  base: "/mystyle-portfolio/",
+  base: "./",
   build: {
     chunkSizeWarningLimit: 700,
     rollupOptions: {

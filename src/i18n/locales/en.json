@@ -8,7 +8,11 @@
     "menu": "Menu",
     "close": "Close"
   },
-  "theme": { "light": "Light", "dark": "Dark", "toggle": "Toggle theme" },
+  "theme": {
+    "light": "Light",
+    "dark": "Dark",
+    "toggle": "Toggle theme"
+  },
   "hero": {
     "eyebrow": "Web & Mobile Developer",
     "title_pre": "I build ",
@@ -61,8 +65,19 @@
   "projects": {
     "eyebrow": "Work",
     "heading": "Featured Projects",
-    "filters": { "all": "All", "web": "Web", "desktop": "Desktop", "mobile": "Mobile", "saas": "SaaS", "java": "Java" },
-    "status": { "completed": "Completed", "in_development": "In Development", "concept": "Concept" },
+    "filters": {
+      "all": "All",
+      "web": "Web",
+      "desktop": "Desktop",
+      "mobile": "Mobile",
+      "saas": "SaaS",
+      "java": "Java"
+    },
+    "status": {
+      "completed": "Completed",
+      "in_development": "In Development",
+      "concept": "Concept"
+    },
     "role_label": "My role",
     "stack_label": "Technologies",
     "live_link": "Live demo",
@@ -86,6 +101,16 @@
       "role": "Founder & Full-Stack Developer of MyStyle (mystyledz.online) — product architecture, UI/UX, and backend engineering.",
       "screenshots": {
         "storefront": "MyStyle live storefront on mystyledz.online"
+      }
+    },
+    "dearbook": {
+      "title": "Dear Book (dearbook.store)",
+      "problem": "An Instagram bookshop needed its own store where readers can browse, search, and order.",
+      "description": "A live online bookshop in Arabic (RTL) and English, with search, categories, language filters, wishlist, cart, customer accounts, order tracking, book requests, and delivery to every Algerian wilaya.",
+      "role": "Designed and built the online store and connected it to its own domain.",
+      "screenshots": {
+        "home": "Dear Book home page with flower-shaped category navigation",
+        "shop": "Dear Book catalog with search and filters"
       }
     },
     "crm": {
